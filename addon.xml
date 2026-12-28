@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.mysearch" name="MySearch" version="1.0.0" provider-name="Luis Rodrigues">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Search the video library, with every context menu</summary>
+    <summary lang="pt_PT">Pesquisa na biblioteca de vídeos, com todos os menus de contexto</summary>
+    <description lang="en_GB">Finds movies, TV shows and episodes by title, and movies and TV shows by actor or director. The results have the context menus of the library, those of Kodi and those of the other addons, and what was already watched is always found: the "hide watched" of the movies and TV shows does not count here.</description>
+    <description lang="pt_PT">Encontra filmes, séries e episódios pelo título, e filmes e séries pelo ator ou realizador. Os resultados têm os menus de contexto da biblioteca, os do Kodi e os dos outros addons, e o que já foi visto aparece sempre: o "ocultar vistos" dos filmes e das séries não conta aqui.</description>
+    <platform>all</platform>
+    <license>GPL-3.0-only</license>
+    <source>https://github.com/5-star/plugin.video.mysearch</source>
+    <news>1.0.0
+- First version</news>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+  </extension>
+</addon>

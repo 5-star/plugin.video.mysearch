@@ -1,0 +1,56 @@
+# Kodi Media Center language file
+# Addon Name: MySearch
+# Addon id: plugin.video.mysearch
+# Addon Provider: Luis Rodrigues
+msgid ""
+msgstr ""
+"Project-Id-Version: plugin.video.mysearch\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_GB\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "#30001"
+msgid "Search the library"
+msgstr ""
+
+msgctxt "#30002"
+msgid "New search..."
+msgstr ""
+
+msgctxt "#30003"
+msgid "Remove this search"
+msgstr ""
+
+msgctxt "#30004"
+msgid "Clear all searches"
+msgstr ""
+
+msgctxt "#30005"
+msgid "Nothing found for \"{0}\""
+msgstr ""
+
+msgctxt "#30010"
+msgid "Movies"
+msgstr ""
+
+msgctxt "#30011"
+msgid "TV shows"
+msgstr ""
+
+msgctxt "#30012"
+msgid "Episodes"
+msgstr ""
+
+msgctxt "#30013"
+msgid "Movies with this actor"
+msgstr ""
+
+msgctxt "#30014"
+msgid "TV shows with this actor"
+msgstr ""
+
+msgctxt "#30015"
+msgid "Movies by this director"
+msgstr ""
