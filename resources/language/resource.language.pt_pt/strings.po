@@ -1,5 +1,5 @@
 # Kodi Media Center language file
-# Addon Name: MySearch
+# Addon Name: mySearch
 # Addon id: plugin.video.mysearch
 # Addon Provider: Luis Rodrigues
 msgid ""
@@ -54,3 +54,63 @@ msgstr "Séries com este ator"
 msgctxt "#30015"
 msgid "Movies by this director"
 msgstr "Filmes deste realizador"
+
+msgctxt "#30016"
+msgid "Movies with it in the plot"
+msgstr "Filmes com isto na sinopse"
+
+msgctxt "#30017"
+msgid "TV shows with it in the plot"
+msgstr "Séries com isto na sinopse"
+
+msgctxt "#30018"
+msgid "Episodes with it in the plot"
+msgstr "Episódios com isto na sinopse"
+
+msgctxt "#30020"
+msgid "Search in the plot / biography"
+msgstr "Procurar na sinopse / biografia"
+
+msgctxt "#30021"
+msgid "Search in StarMovies"
+msgstr "Procurar no StarMovies"
+
+msgctxt "#30022"
+msgid "Movies in StarMovies"
+msgstr "Filmes no StarMovies"
+
+msgctxt "#30023"
+msgid "TV shows in StarMovies"
+msgstr "Séries no StarMovies"
+
+msgctxt "#30024"
+msgid "To search in StarMovies, the Star Movies add-on has to be installed and connected to your account"
+msgstr "Para procurar no StarMovies é preciso ter o addon Star Movies instalado e ligado à tua conta"
+
+msgctxt "#30025"
+msgid "StarMovies did not answer"
+msgstr "O StarMovies não respondeu"
+
+msgctxt "#30026"
+msgid "in the library"
+msgstr "na biblioteca"
+
+msgctxt "#30027"
+msgid "Movies in StarMovies with it in the plot"
+msgstr "Filmes do StarMovies com isto na sinopse"
+
+msgctxt "#30028"
+msgid "TV shows in StarMovies with it in the plot"
+msgstr "Séries do StarMovies com isto na sinopse"
+
+msgctxt "#30029"
+msgid "People in StarMovies with it in the biography"
+msgstr "Pessoas do StarMovies com isto na biografia"
+
+msgctxt "#30030"
+msgid "Too many searches in StarMovies: wait a minute"
+msgstr "Demasiadas pesquisas no StarMovies: espera um minuto"
+
+msgctxt "#30031"
+msgid "Daily limit of StarMovies requests reached. Try again tomorrow"
+msgstr "Atingido o limite diário de pedidos ao StarMovies. Tenta amanhã"

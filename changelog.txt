@@ -1,2 +1,7 @@
+1.0.1
+- Check boxes to search in StarMovies too (with the Star Movies add-on connected to your account), and in the plots and biographies
+- The lists show the year, the duration, the rating and the genre
+- Actors and directors are found by whole words of the name: "jazz" no longer finds "Jazzie"
+
 1.0.0
 - First version
